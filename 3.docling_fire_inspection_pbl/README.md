@@ -28,7 +28,6 @@
     inspection_eval_set.csv                      평가셋 26문항
     SOURCE.md
   output/              미리 만든 변환 결과와 노트북 산출물
-  instructor_notes/    강사 노트
 ```
 
 ## 노트북

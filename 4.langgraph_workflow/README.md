@@ -20,7 +20,6 @@ State·Node·Edge를 익히고(4-1~4-3), 웹 검색 도구로 병렬·순차·�
   data/
     web_questions.csv     실습 질문 12개와 라우팅 정답 (4-5~4-8차시)
     SOURCE.md
-  instructor_notes/       강사 노트
 ```
 
 ## 노트북

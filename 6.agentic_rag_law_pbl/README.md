@@ -25,7 +25,6 @@
     AI기본법_법률_2027-04-21시행예정.xml    공포 후 시행 전 개정 법률 (실습 문제용)
     law_eval_set.csv                       평가셋 24문항
     SOURCE.md                              출처·기준일·이용 조건
-  instructor_notes/part6_강사노트.md
 ```
 
 ## 노트북

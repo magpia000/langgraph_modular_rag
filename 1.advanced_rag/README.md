@@ -23,7 +23,6 @@ IITP「2027 AI·ICT 10대 이슈」보고서를 대상으로 Naive RAG의 한계
   1.advanced_rag/
     01_*.ipynb ~ 08_*.ipynb  차시별 노트북 (정답 포함, 이 폴더에서 바로 실행)
     data/                원본 PDF, 기준 변환 MD, 정제 MD, SOURCE.md
-    instructor_notes/    강사 노트
 ```
 
 ## 공통 모듈 (common) 사용 규칙

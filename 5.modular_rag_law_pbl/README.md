@@ -34,7 +34,6 @@
     schemas.py                             요청·응답 모양
     test_api.py                            API 시험 스크립트 (5-8차시)
     stream_client.py                       /ask/stream을 터미널에서 받아 보는 클라이언트
-  instructor_notes/part5_강사노트.md
 ```
 
 ## 노트북

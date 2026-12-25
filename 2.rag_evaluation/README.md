@@ -18,7 +18,6 @@
     01_*.ipynb ~ 08_*.ipynb  차시별 노트북 (정답 포함, 이 폴더에서 바로 실행)
     09_ranx_ragas_evaluation.ipynb  강사 참고 노트북 (시간표 밖, ranx + RAGAS 통합 심화)
     data/eval_set.csv    평가셋 26문항 (질문, 유형, 참조 답변, 근거 문구)
-    instructor_notes/    강사 노트
 ```
 
 ## 차시별로 rag_modules에 더하는 함수
