@@ -219,7 +219,7 @@ __marimo__/
 
 # ============================================================
 # 2027 과정 전용 (실습 저장소 기준: 노트북 실행에 필요한 것만 올린다)
-#  - 남기는 것: 파트0~5 노트북·README·data·실습 코드(api/, tests/ 등),
+#  - 남기는 것: 파트0~6 노트북·README·data·실습 코드(api/, tests/ 등),
 #    파트3 output/의 변환 결과·점수 CSV, checkpoints/(Qdrant 스냅샷·저장된 결과),
 #    common/, rag_modules/, docker-compose.yml, .env.example,
 #    teaching_kit/의 환경점검·대체모델 가이드(README와 노트북이 안내하는 문서)
@@ -250,13 +250,10 @@ instructor_notes/
 /3.docling_fire_inspection_pbl/output/score_chart.png
 /3.docling_fire_inspection_pbl/output/score_summary.csv
 
-# 파트6·7 참고 실습 (공유 제외) 및 두 파트 전용 스냅샷·실행본
-# /6.agentic_rag_law_pbl/
+# 파트7 참고 실습 (공유 제외) 및 전용 스냅샷
 /7.docling_manual_pbl/
 /7.docling_manual_pbl_old/
-/checkpoints/part6/
 /checkpoints/part7/
-/rag_modules/graph_rag.py
 
 # 로컬 모델·검색 캐시 (HuggingFace, FlashRank 등은 각자 PC에서 다시 받음)
 .cache/
